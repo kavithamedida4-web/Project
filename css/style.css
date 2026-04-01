@@ -1,0 +1,27 @@
+body{
+    padding: 0%;
+}
+header{
+    background-color:#003049;
+    color:rgb(239, 236, 236);
+    text-align: left;
+    padding: 5px;
+    font-size:9px;
+}
+.content{
+    background-color: #014f86;
+    color: rgb(5, 5, 5);
+    text-align: center;
+    padding: 10px;
+}
+footer{
+    background-color:rgb(12, 38, 95);
+    color:rgb(239, 236, 236);
+    text-align: center;
+    padding: 5px;
+    font-size:20px;
+}
+hr{
+    border: 1px solid rgb(239, 236, 236);
+}
+
